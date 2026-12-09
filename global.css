@@ -14,3 +14,10 @@
     --text-color: #333333;
     --font-family: 'Arial', sans-serif;
 }
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
