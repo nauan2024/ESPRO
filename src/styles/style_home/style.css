@@ -36,3 +36,27 @@ header nav a:hover{
     text-decoration: underline;
     transform: translateY(-5px);
 }
+
+.containercard{
+    display: flex;
+    gap:20px;
+}
+
+.card_information{
+    width: 300px;
+    text-align: center;
+    border:1px solid var(--gray-color);
+    padding: 10px;
+}
+
+.card_information p{
+    border-top: 1px solid var(--gray-color);
+    padding: 10px;
+}
+.card_information img{
+    width: 260px;
+    height: 200px;
+    border-radius: 10px;
+    
+    
+}
