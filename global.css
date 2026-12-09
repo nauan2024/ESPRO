@@ -1,0 +1,16 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    border: none;
+}
+
+/*se quiser fazer um negócio bacana da para colocar um root aqui, mas as cores ficariam a mercê dos designers*/
+
+:root{
+    --primary-color: #1E90FF;
+    --secondary-color: #FF6347;
+    --background-color: #F5F5F5;
+    --text-color: #333333;
+    --font-family: 'Arial', sans-serif;
+}
