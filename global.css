@@ -10,8 +10,8 @@
 :root{
     --primary-color: #1E90FF;
     --secondary-color: #FF6347;
-    --background-color: #F5F5F5;
-    --text-color: #333333;
+    --white-color: #F5F5F5;
+    --gray-color: #333333;
     --font-family: 'Arial', sans-serif;
 }
 

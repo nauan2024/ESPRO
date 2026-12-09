@@ -3,7 +3,8 @@
 header {
     
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
+    align-items: center;
     width: 80%;
     background-color: var(--primary-color);
     color: var(--text-color);
@@ -16,4 +17,22 @@ header img{
     width: 100px;
 }
 
+header nav{
+    display: flex;
+    gap:40px;
+    text-decoration: none;
+}
 
+header nav a{
+    text-decoration: none;
+    color: var(--white-color);
+    font-size: 20px;
+    font-family: var(--font-family);
+}
+
+header nav a:hover{
+    color: var(--secondary-color);
+    transition: 0.5s;
+    text-decoration: underline;
+    transform: translateY(-5px);
+}
